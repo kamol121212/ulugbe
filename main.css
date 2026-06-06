@@ -1,0 +1,17 @@
+.a{
+   width: 500px;
+   height: 300px;
+   border: 2px solid black;
+   background-color: black;
+}
+.q{
+    margin-top: 60px;
+    text-align: center;
+    color: red;
+    font-size: 120px;
+}
+.a1{
+    color: red;
+    text-align: center;
+    margin-left: 10px;
+}
